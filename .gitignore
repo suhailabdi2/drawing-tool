@@ -1,0 +1,25 @@
+# Node modules
+frontend/node_modules/
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Go build output
+*.exe
+*.exe~
+*.out
+*.test
+
+# Environment files
+*.env
